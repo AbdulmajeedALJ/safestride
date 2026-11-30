@@ -446,6 +446,14 @@ img { display: block; max-width: 100%; }
 .foot-links { display: flex; flex-wrap: wrap; gap: 10px 22px; justify-content: flex-end; list-style: none; margin: 0; padding: 0; }
 .foot-links a { color: var(--muted); text-decoration: none; font-size: 0.9rem; }
 .foot-links a:hover { color: var(--ink); }
+.video-link {
+  justify-self: start; display: inline-flex; align-items: center; gap: 12px; min-height: 48px; padding: 0 20px 0 8px;
+  border-radius: 999px; background: var(--brand-soft); color: var(--brand-ink); text-decoration: none;
+  font: 600 0.95rem/1 var(--f-body); transition: transform .2s ease;
+}
+.video-link:hover { transform: translateY(-1px); }
+.video-link .play { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--brand); color: var(--on-brand); }
+.video-link .play svg { width: 12px; height: 12px; margin-left: 2px; }
 .legal { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; color: var(--faint); font-size: 0.82rem; }
 @media (max-width: 760px) { .foot { grid-template-columns: 1fr; } .foot-links { justify-content: flex-start; } }
 
@@ -933,6 +941,10 @@ img { display: block; max-width: 100%; }
           SafeStride
         </a>
         <p>Smart insoles and an ankle band that read how you walk, warn you early and bring help faster.</p>
+        <a class="video-link" href="https://youtu.be/v4dPhejXvNs" target="_blank" rel="noopener">
+          <span class="play" aria-hidden="true"><svg viewBox="0 0 12 12" fill="currentColor"><path d="M2 1l9 5-9 5z"/></svg></span>
+          Watch the showcase video
+        </a>
       </div>
       <ul class="foot-links">
         <li><a href="#inside">Product</a></li>
