@@ -186,7 +186,7 @@ img { display: block; max-width: 100%; }
   box-shadow: var(--shadow);
   will-change: transform;
 }
-.hero-media img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; transform: scale(calc(1.08 - 0.08 * var(--p))); }
+.hero-media img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; transform: scale(calc(1.08 - 0.08 * var(--p))); }
 .facts { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: clamp(40px, 6vw, 64px); border-top: 1px solid var(--line); }
 .fact { padding: 26px 24px 0 0; display: grid; gap: 8px; align-content: start; }
 .fact + .fact { padding-left: 24px; border-left: 1px solid var(--line); }
@@ -221,7 +221,7 @@ img { display: block; max-width: 100%; }
 .story-stage { position: sticky; top: calc(env(safe-area-inset-top, 0px) + var(--header-h) + 28px); align-self: start; }
 .stage-frame {
   position: relative; overflow: hidden; border-radius: var(--radius); background: var(--photo-bg);
-  aspect-ratio: 3 / 2; max-width: 100%; box-shadow: var(--shadow);
+  aspect-ratio: 16 / 9; max-width: 100%; box-shadow: var(--shadow);
 }
 .stage-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 0 0; transition: transform 1.1s cubic-bezier(.2, .7, .1, 1); will-change: transform; }
 .stage-tag {
@@ -502,7 +502,7 @@ img { display: block; max-width: 100%; }
         </div>
       </div>
       <div class="hero-media">
-        <img src="assets/safestride-product.jpg" width="1600" height="1067" alt="Exploded view of a SafeStride insole showing the top cover, eight pressure sensors, the frame and the electronics tray, next to the ankle band.">
+        <img src="assets/safestride-hero.jpg" width="1280" height="720" alt="SafeStride insole with eight pressure sensors and a built-in electronics module, next to the ankle band opened to show its circuit board, battery and vibration motor.">
       </div>
       <div class="facts">
         <div class="fact"><b>16</b><span>pressure points across both feet</span></div>
@@ -547,7 +547,7 @@ img { display: block; max-width: 100%; }
       <div class="story">
         <div class="story-stage">
           <div class="stage-frame">
-            <img class="stage-img" src="assets/safestride-product.jpg" width="1600" height="1067" alt="SafeStride insole layers and ankle band.">
+            <img class="stage-img" src="assets/safestride-hero.jpg" width="1280" height="720" alt="SafeStride insole and ankle band.">
             <span class="stage-tag">Overview</span>
             <span class="stage-dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span>
           </div>
@@ -558,30 +558,30 @@ img { display: block; max-width: 100%; }
             <h3>Three parts. One system.</h3>
             <p>Two smart insoles and an ankle band work together on your body, then hand off to the SafeStride app on your phone.</p>
           </li>
-          <li class="story-step" data-tag="Top layer" data-fx="0.47" data-fy="0.13" data-s="1.7">
-            <p class="eyebrow">Top layer</p>
+          <li class="story-step" data-tag="Insole" data-fx="0.25" data-fy="0.5" data-s="1.45">
+            <p class="eyebrow">Insole</p>
             <h3>Designed for all-day wear.</h3>
             <p>No rigid part rises more than 6 mm inside the insole, and insulation and strain relief keep the electronics away from your foot.</p>
           </li>
-          <li class="story-step" data-tag="Sensor layer" data-fx="0.5" data-fy="0.3" data-s="1.75">
+          <li class="story-step" data-tag="Sensors" data-fx="0.2" data-fy="0.42" data-s="1.8">
             <p class="eyebrow">Sensor layer</p>
             <h3>Eight pressure points per foot.</h3>
             <p>Sensors under the big toe, the ball of the foot, the midfoot and the heel track how your weight rolls through every step and how it shifts between your feet.</p>
           </li>
-          <li class="story-step" data-tag="Wiring" data-fx="0.47" data-fy="0.46" data-s="1.7">
+          <li class="story-step" data-tag="Wiring" data-fx="0.27" data-fy="0.55" data-s="2">
             <p class="eyebrow">Wiring</p>
             <h3>Every channel stays in order.</h3>
-            <p>Each sensor has a fixed position and channel, so the firmware always knows which part of your foot it is reading. Each lead is secured with strain relief so it holds as the insole flexes.</p>
+            <p>Each sensor has a fixed position and channel, so the firmware always knows which part of your foot it is reading. Flexible printed traces carry every channel to the electronics module and bend with the insole as you walk.</p>
           </li>
-          <li class="story-step" data-tag="Electronics" data-fx="0.44" data-fy="0.64" data-s="1.85">
-            <p class="eyebrow">Electronics tray</p>
-            <h3>A full sensing lab, under the sole.</h3>
+          <li class="story-step" data-tag="Electronics" data-fx="0.37" data-fy="0.55" data-s="2.3">
+            <p class="eyebrow">Electronics module</p>
+            <h3>A full sensing lab, built into the arch.</h3>
             <p>Signal amplifiers, a Bluetooth controller, a protected Li-Po battery and USB-C charging. Each insole is sampled 100 times a second.</p>
           </li>
-          <li class="story-step" data-tag="Ankle band" data-fx="0.84" data-fy="0.84" data-s="2">
+          <li class="story-step" data-tag="Ankle band" data-fx="0.74" data-fy="0.42" data-s="1.8">
             <p class="eyebrow">Ankle band</p>
             <h3>The brain sits at the ankle.</h3>
-            <p>The band adds a 6-axis motion sensor and runs SafeStride's fall model on the device itself. When your walking turns unsteady, it vibrates to warn you right away.</p>
+            <p>The band adds a 6-axis motion sensor, a vibration motor and its own processor, and runs SafeStride's fall model on the device itself. When your walking turns unsteady, it vibrates to warn you right away.</p>
           </li>
         </ol>
       </div>
