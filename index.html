@@ -9,7 +9,9 @@
 <meta name="description" content="SafeStride pairs pressure-sensing insoles with a smart ankle band that detects falls on the device and alerts family within seconds.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="ar" href="ar.html">
 <style>
 /* Layout: full-width colour bands around a 1200px column; two scroll-driven scenes (layer zoom, process track) carry the motion. */
 :root {
@@ -157,6 +159,14 @@ img { display: block; max-width: 100%; }
 .nav-links a { text-decoration: none; font-size: 0.92rem; font-weight: 500; color: var(--muted); transition: color .2s ease; }
 .nav-links a:hover { color: var(--ink); }
 .nav .btn { min-height: 40px; padding: 0 18px; font-size: 0.9rem; }
+.nav-actions { display: flex; align-items: center; gap: 10px; }
+.lang-link {
+  display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px;
+  border: 1.5px solid var(--line); color: var(--ink); text-decoration: none; font: 600 0.9rem/1 var(--f-body);
+  transition: border-color .2s ease;
+}
+.lang-link:hover { border-color: var(--brand); }
+.lang-link[lang="ar"] { font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif; }
 @media (max-width: 920px) { .nav-links { display: none; } }
 
 /* Hero */
@@ -506,7 +516,6 @@ img { display: block; max-width: 100%; }
 </style>
 </head>
 <body>
-
 <header class="site-header">
   <div class="wrap nav">
     <a class="logo" href="#top" aria-label="SafeStride home">
@@ -528,7 +537,10 @@ img { display: block; max-width: 100%; }
       <li><a href="#demo">Demo</a></li>
       <li><a href="#technology">Technology</a></li>
     </ul>
-    <a class="btn btn-primary" href="#team">Meet the team</a>
+    <div class="nav-actions">
+      <a class="lang-link" href="ar.html" lang="ar" hreflang="ar">العربية</a>
+      <a class="btn btn-primary" href="#team">Meet the team</a>
+    </div>
   </div>
 </header>
 
